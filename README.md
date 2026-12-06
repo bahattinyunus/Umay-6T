@@ -141,3 +141,7 @@ Simülatör bu dosyayı okur ve iki zaman damgası arasındaki hareketi "enterpo
 
 ---
 *Bu dokümantasyon, projenin şeffaflığını ve bilimsel tekrarlanabilirliğini sağlamak amacıyla detaylandırılmıştır.*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
